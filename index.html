@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Auditoria - Questões Comentadas | Curso de Contabilidade Professor Moreira</title>
+<style>
+  :root{
+    --azul:#dff1ff;
+    --azul-borda:#8fc8ec;
+    --verde:#e6f7df;
+    --verde-borda:#9fd28e;
+    --rosa:#ffe6f0;
+    --rosa-borda:#efa9c4;
+    --roxo:#eee4ff;
+    --roxo-borda:#c3a6ef;
+    --texto:#1d2433;
+    --cinza:#f8fafc;
+    --borda:#d7dee8;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    background:#eef3f7;
+    color:var(--texto);
+    font-family:Arial, Helvetica, sans-serif;
+    line-height:1.55;
+    font-size:15px;
+  }
+  .toolbar{
+    position:sticky;top:0;z-index:20;
+    background:#ffffffee;
+    border-bottom:1px solid var(--borda);
+    padding:10px;text-align:center;
+    backdrop-filter: blur(6px);
+  }
+  .toolbar button{
+    border:0;border-radius:12px;padding:10px 18px;font-weight:700;cursor:pointer;
+    background:#dff1ff;color:#123b5c;border:1px solid #8fc8ec;
+  }
+  .page{
+    width:210mm;
+    min-height:297mm;
+    margin:12mm auto;
+    padding:13mm 13mm 18mm 13mm;
+    background:white;
+    box-shadow:0 8px 28px rgba(20,40,80,.12);
+    position:relative;
+  }
+  header{
+    border:2px solid var(--azul-borda);
+    background:linear-gradient(90deg,var(--azul),var(--roxo),var(--rosa));
+    padding:16px 18px;
+    border-radius:18px;
+    text-align:center;
+    margin-bottom:16px;
+  }
+  h1{font-size:27px;margin:0 0 6px 0;color:#15355b;letter-spacing:.3px;text-transform:uppercase;}
+  h2{font-size:22px;margin:20px 0 10px 0;color:#263b70;border-left:8px solid var(--azul-borda);padding-left:10px;}
+  h3{font-size:18px;margin:0 0 10px 0;color:#2b3a54;}
+  .sub{font-size:15px;font-weight:700;color:#42516b;}
+  .orientacao{
+    background:var(--verde);border:1.5px solid var(--verde-borda);border-radius:16px;padding:13px 15px;margin:12px 0 18px 0;
+  }
+  .questao{
+    page-break-inside:avoid;break-inside:avoid;
+    border:1.5px solid var(--borda);border-radius:18px;margin:14px 0;padding:15px 16px;background:#fff;
+  }
+  .questao:nth-of-type(4n+1){background:var(--azul);border-color:var(--azul-borda);}
+  .questao:nth-of-type(4n+2){background:var(--verde);border-color:var(--verde-borda);}
+  .questao:nth-of-type(4n+3){background:var(--rosa);border-color:var(--rosa-borda);}
+  .questao:nth-of-type(4n+4){background:var(--roxo);border-color:var(--roxo-borda);}
+  .numero{
+    display:inline-block;background:white;border:1px solid var(--borda);border-radius:999px;padding:5px 12px;font-weight:800;color:#263b70;margin-bottom:8px;
+  }
+  .alternativas{margin:8px 0 0 0;padding-left:0;list-style:none;}
+  .alternativas li{margin:4px 0;padding:5px 8px;background:rgba(255,255,255,.65);border-radius:10px;}
+  .resolucao{
+    margin-top:12px;background:rgba(255,255,255,.82);border-left:6px solid #84b6e2;border-radius:12px;padding:12px 14px;
+  }
+  .gabarito{
+    font-weight:900;color:#14345c;background:#fff;border:1px solid var(--borda);border-radius:12px;padding:8px 10px;margin:8px 0;display:inline-block;
+  }
+  .dica{background:#fff;border:1px dashed #9cb5cc;border-radius:12px;padding:10px;margin:10px 0;font-weight:700;}
+  .tabela{width:100%;border-collapse:collapse;margin:10px 0;background:white;border-radius:12px;overflow:hidden;}
+  .tabela th,.tabela td{border:1px solid #cbd5e1;padding:8px;text-align:left;vertical-align:top;}
+  .tabela th{background:#eaf5ff;color:#173a5e;}
+  footer{
+    position:absolute;bottom:8mm;left:13mm;right:13mm;text-align:center;
+    font-size:12px;color:#46566b;border-top:1px solid var(--borda);padding-top:6px;font-weight:700;
+  }
+  .page-break{page-break-before:always;break-before:page;}
+  .mini{font-size:13px;color:#526173;}
+  @media print{
+    body{background:white;font-size:14px;}
+    .toolbar{display:none;}
+    .page{margin:0;box-shadow:none;width:210mm;min-height:297mm;page-break-after:always;}
+    .questao{page-break-inside:avoid;break-inside:avoid;}
+    @page{size:A4;margin:0;}
+  }
+</style>
+</head>
+<body>
+<div class="toolbar"><button onclick="window.print()">🖨️ Imprimir / Salvar em PDF</button></div>
+
+<section class="page">
+<header>
+  <h1>Auditoria</h1>
+  <div class="sub">Questões para treino + resolução comentada em formato de apostila</div>
+</header>
+<div class="orientacao">
+  <strong>📘 Orientação ao aluno:</strong> primeiro resolva as questões sem olhar o gabarito. Depois avance para a parte comentada e confira o raciocínio completo. Marque as questões que errou para revisar antes da prova.
+</div>
+<h2>Parte 1 — Questões para o aluno resolver ✍️</h2>
+
+<div class="questao"><span class="numero">Questão 01</span><p>Joaquim, auditor renomado, foi consultado pela firma de auditoria Novos Auditores ABC, com a seguinte problemática: ao realizarem a análise do Balanço Patrimonial de um de seus clientes, foi constatado um valor substancial de Fornecedores em seu Passivo em todos os meses, caracterizando um acordo firmado de maneira recorrente; apesar disso, não foi encontrado na documentação de seu cliente o contrato que assegurasse essa relação contratual.</p><p>De acordo com a NBC TA 500 - EVIDÊNCIA DE AUDITORIA, nessa situação hipotética, assinale o procedimento mais adequado que Joaquim deveria indicar à firma Novos Auditores ABC, para que eles confirmassem tal relação.</p><ul class="alternativas"><li>(A) Observação.</li><li>(B) Recálculo.</li><li>(C) Análise Recombinante.</li><li>(D) Confirmação Externa.</li></ul></div>
+<div class="questao"><span class="numero">Questão 02</span><p>Com base na NBC TA 705 – MODIFICAÇÕES NA OPINIÃO DO AUDITOR INDEPENDENTE, o tipo de parecer que o Auditor deve emitir quando, tendo obtido evidência de auditoria apropriada e suficiente, conclui que as distorções, individualmente ou em conjunto, são relevantes e generalizadas para as demonstrações contábeis é</p><ul class="alternativas"><li>(A) a opinião com ressalva.</li><li>(B) a opinião adversa.</li><li>(C) a abstenção de opinião.</li><li>(D) o parágrafo de ênfase.</li></ul></div>
+<div class="questao"><span class="numero">Questão 03</span><p>Com relação à auditoria de demonstrações contábeis, avalie se afirmativas a seguir são verdadeiras (V) ou falsas (F).</p><p>( ) O objetivo da auditoria é aumentar o grau de confiança nas demonstrações contábeis por parte dos usuários.</p><p>( ) O objetivo da auditoria é alcançado mediante a expressão de uma opinião pelo auditor sobre se as demonstrações contábeis foram elaboradas, em todos os aspectos relevantes, em conformidade com uma estrutura de relatório financeiro aplicável.</p><p>( ) As demonstrações contábeis sujeitas à auditoria são as da entidade, elaboradas pela sua administração, com supervisão geral dos responsáveis pela governança.</p><p>As afirmativas são, respectivamente,</p><ul class="alternativas"><li>(A) V – V – V.</li><li>(B) V – F – V.</li><li>(C) F – V – V.</li><li>(D) V – V – F.</li></ul></div>
+<div class="questao"><span class="numero">Questão 04</span><p>Ao realizar a auditoria independente de uma sociedade empresária, o auditor verificou que não seria possível a obtenção de evidência apropriada e suficiente de auditoria para fundamentar a sua opinião. No entanto, concluiu que os possíveis efeitos de distorções não detectadas sobre as demonstrações contábeis poderiam ser relevantes, mas não generalizados.</p><p>Nesse caso, o auditor deve expressar uma opinião</p><ul class="alternativas"><li>(A) adversa.</li><li>(B) sem ressalva.</li><li>(C) com ressalva.</li><li>(D) com abstenção.</li></ul></div>
+<footer>Curso de Contabilidade Professor Moreira</footer>
+</section>
+
+<section class="page">
+<header><h1>Auditoria</h1><div class="sub">Parte 1 — Questões para resolver</div></header>
+<div class="questao"><span class="numero">Questão 05</span><p>A Estrutura Conceitual para Trabalhos de Asseguração define os objetivos e elementos essenciais dos serviços de auditoria, destacando a importância de uma abordagem sistemática e disciplinada na emissão de opiniões.</p><p>Os dois tipos de trabalho de asseguração são</p><ul class="alternativas"><li>(A) a Direta e a Indireta.</li><li>(B) a Limitada e a Direta.</li><li>(C) a Razoável e a Indireta.</li><li>(D) a Limitada e Razoável.</li></ul></div>
+<div class="questao"><span class="numero">Questão 06</span><p>O auditor João Batista, ao realizar um trabalho de auditoria para a AXT Ltda., constatou deficiências no controle interno da entidade e, ao aplicar testes, verificou que tais deficiências eram significativas, individualmente ou em conjunto.</p><p>Considerando os postulados da NBC TA 265 – COMUNICAÇÃO DE DEFICIÊNCIAS DE CONTROLE INTERNO, o procedimento adequado a ser seguido por João Batista nessa situação é</p><ul class="alternativas"><li>(A) declarar isenção por se tratar de assuntos internos da entidade.</li><li>(B) confrontar diretamente o Controle Interno.</li><li>(C) reportar por escrito as deficiências encontradas tempestivamente a administração.</li><li>(D) registrar em ata, e divulgar ao término da auditoria.</li></ul></div>
+<div class="questao"><span class="numero">Questão 07</span><p>Uma empresa de auditoria independente precisou contratar o trabalho de um especialista na área de Tecnologia da Informação. Após receber as conclusões do especialista, foi constatado que esse trabalho era adequado para fins da auditoria. Com base na NBC TA 620 – UTILIZAÇÃO DO TRABALHO DE ESPECIALISTAS, assinale a afirmativa correta acerca da responsabilidade do auditor ao emitir a sua opinião.</p><ul class="alternativas"><li>(A) O auditor tem sua responsabilidade dividida com o especialista em todo o trabalho.</li><li>(B) O auditor é o único responsável por expressar opinião de auditoria, e essa responsabilidade não é reduzida pelo trabalho de especialista contratado pelo auditor.</li><li>(C) O auditor é responsável pela parte contábil, e o especialista, pelo trabalho que fez.</li><li>(D) O auditor, modificando sua opinião em virtude do trabalho do especialista, não terá nenhuma responsabilidade, sendo a responsabilidade transferida ao especialista.</li></ul></div>
+<div class="questao"><span class="numero">Questão 08</span><p>No exercício de 2024, uma sociedade empresária foi incluída em um Plano de Refinanciamento de Impostos. O fato foi apropriadamente divulgado nas demonstrações contábeis. Mesmo sendo divulgado o Plano de Refinanciamento de Impostos, o auditor julgou que o assunto é de importância fundamental para o entendimento pelos usuários das demonstrações contábeis.</p><p>Assim, o auditor independente incluirá, em seu relatório,</p><ul class="alternativas"><li>(A) uma ressalva.</li><li>(B) um fato relevante.</li><li>(C) um parágrafo de ênfase.</li><li>(D) um parágrafo de outros assuntos.</li></ul></div>
+<footer>Curso de Contabilidade Professor Moreira</footer>
+</section>
+
+<section class="page">
+<header><h1>Auditoria</h1><div class="sub">Parte 1 — Questões para resolver</div></header>
+<div class="questao"><span class="numero">Questão 09</span><p>Durante a execução dos trabalhos de campo de auditoria das demonstrações financeiras de uma empresa de médio porte, um Auditor, ao revisar os lançamentos contábeis no sistema de gestão, identificou diversas transações de vendas que não tinham respaldo em contratos ou faturas válidas.</p><p>Aplicando os procedimentos previstos na norma de auditoria correspondente, que trata da responsabilidade do auditor em relação à fraude na auditoria de demonstrações contábeis, o Auditor aprofundou a investigação e constatou que um funcionário do setor financeiro havia registrado vendas fictícias para inflar as receitas da empresa, o que caracterizava fraude com a intenção de manipular os resultados financeiros.</p><p>Frente à gravidade da situação, o Auditor deve, imediatamente,</p><ul class="alternativas"><li>(A) procurar a ajuda de especialistas.</li><li>(B) renunciar ao trabalho.</li><li>(C) fazer uma denúncia anônima para a Polícia Federal.</li><li>(D) relatar ao Conselho de Administração.</li></ul></div>
+<div class="questao"><span class="numero">Questão 10</span><p>Em um treinamento para novos auditores, o instrutor destacou que, mesmo após a execução adequada dos procedimentos, pode haver a emissão de uma opinião inadequada sobre as demonstrações contábeis.</p><p>Esse cenário representa o conceito de risco de auditoria, que pode ser definido como</p><ul class="alternativas"><li>(A) julgamento técnico realizado com base na experiência do auditor, sujeito a diferentes interpretações.</li><li>(B) erro natural ocorrido durante o processo contábil, sem intenção da administração, mas que afeta o resultado final.</li><li>(C) probabilidade de falha nos procedimentos ou controles, levando a conclusões incorretas sobre as demonstrações contábeis.</li><li>(D) possibilidade de o auditor emitir uma opinião inadequada sobre demonstrações contábeis que contenham distorções relevantes não detectadas.</li></ul></div>
+<div class="orientacao"><strong>✅ Fim da primeira parte.</strong> Agora confira a resolução comentada, questão por questão.</div>
+<footer>Curso de Contabilidade Professor Moreira</footer>
+</section>
+
+<section class="page">
+<header><h1>Auditoria</h1><div class="sub">Parte 2 — Questões comentadas tipo apostila 📚</div></header>
+<h2>Resolução comentada</h2>
+<div class="questao"><span class="numero">Questão 01</span><p>Joaquim, auditor renomado, foi consultado pela firma de auditoria Novos Auditores ABC, com a seguinte problemática: ao realizarem a análise do Balanço Patrimonial de um de seus clientes, foi constatado um valor substancial de Fornecedores em seu Passivo em todos os meses, caracterizando um acordo firmado de maneira recorrente; apesar disso, não foi encontrado na documentação de seu cliente o contrato que assegurasse essa relação contratual.</p><p>De acordo com a NBC TA 500 - EVIDÊNCIA DE AUDITORIA, nessa situação hipotética, assinale o procedimento mais adequado que Joaquim deveria indicar à firma Novos Auditores ABC, para que eles confirmassem tal relação.</p><ul class="alternativas"><li>(A) Observação.</li><li>(B) Recálculo.</li><li>(C) Análise Recombinante.</li><li>(D) Confirmação Externa.</li></ul><div class="resolucao"><div class="gabarito">✅ Gabarito: D — Confirmação Externa.</div><p>A situação apresenta um saldo relevante e recorrente na conta <strong>Fornecedores</strong>, mas a documentação interna da entidade não contém contrato que comprove a relação. Quando a evidência interna é insuficiente, o auditor deve buscar evidência mais forte e independente.</p><p>A <strong>confirmação externa</strong> é a evidência obtida diretamente de terceiro independente, como fornecedor, banco, cliente ou advogado. No caso, o fornecedor poderia confirmar a existência da relação, os valores devidos, as condições e eventuais obrigações.</p><p><strong>Por que as demais estão erradas?</strong></p><p><strong>A) Observação:</strong> serve para acompanhar a execução de processo ou procedimento. Não confirma, por si só, contrato com fornecedor.</p><p><strong>B) Recálculo:</strong> verifica exatidão matemática. Não confirma existência de relação contratual.</p><p><strong>C) Análise recombinante:</strong> não corresponde ao procedimento típico previsto na NBC TA 500.</p><div class="dica">🎯 Palavra-chave da questão: terceiro externo. Quando precisa confirmar com banco, cliente ou fornecedor, pense em <strong>confirmação externa</strong>.</div></div></div>
+<div class="questao"><span class="numero">Questão 02</span><p>Com base na NBC TA 705 – MODIFICAÇÕES NA OPINIÃO DO AUDITOR INDEPENDENTE, o tipo de parecer que o Auditor deve emitir quando, tendo obtido evidência de auditoria apropriada e suficiente, conclui que as distorções, individualmente ou em conjunto, são relevantes e generalizadas para as demonstrações contábeis é</p><ul class="alternativas"><li>(A) a opinião com ressalva.</li><li>(B) a opinião adversa.</li><li>(C) a abstenção de opinião.</li><li>(D) o parágrafo de ênfase.</li></ul><div class="resolucao"><div class="gabarito">✅ Gabarito: B — Opinião adversa.</div><p>A NBC TA 705 trata das modificações na opinião do auditor. Quando o auditor obteve evidência suficiente e apropriada e conclui que há <strong>distorções relevantes e generalizadas</strong>, deve emitir <strong>opinião adversa</strong>.</p><table class="tabela"><tr><th>Situação</th><th>Efeito</th><th>Opinião</th></tr><tr><td>Distorção relevante, mas não generalizada</td><td>Afeta parte das demonstrações</td><td>Com ressalva</td></tr><tr><td>Distorção relevante e generalizada</td><td>Afeta amplamente as demonstrações</td><td>Adversa</td></tr><tr><td>Não obtém evidência; efeito relevante, mas não generalizado</td><td>Limitação parcial</td><td>Com ressalva</td></tr><tr><td>Não obtém evidência; efeito relevante e generalizado</td><td>Limitação ampla</td><td>Abstenção</td></tr></table><p>Como a questão fala em distorção relevante e generalizada, a resposta é <strong>opinião adversa</strong>.</p></div></div>
+<footer>Curso de Contabilidade Professor Moreira</footer>
+</section>
+
+<section class="page">
+<header><h1>Auditoria</h1><div class="sub">Parte 2 — Resolução comentada</div></header>
+<div class="questao"><span class="numero">Questão 03</span><p>Com relação à auditoria de demonstrações contábeis, avalie se afirmativas a seguir são verdadeiras (V) ou falsas (F).</p><p>( ) O objetivo da auditoria é aumentar o grau de confiança nas demonstrações contábeis por parte dos usuários.</p><p>( ) O objetivo da auditoria é alcançado mediante a expressão de uma opinião pelo auditor sobre se as demonstrações contábeis foram elaboradas, em todos os aspectos relevantes, em conformidade com uma estrutura de relatório financeiro aplicável.</p><p>( ) As demonstrações contábeis sujeitas à auditoria são as da entidade, elaboradas pela sua administração, com supervisão geral dos responsáveis pela governança.</p><p>As afirmativas são, respectivamente,</p><ul class="alternativas"><li>(A) V – V – V.</li><li>(B) V – F – V.</li><li>(C) F – V – V.</li><li>(D) V – V – F.</li></ul><div class="resolucao"><div class="gabarito">✅ Gabarito: A — V – V – V.</div><p><strong>Primeira afirmativa:</strong> verdadeira. O objetivo da auditoria é aumentar o grau de confiança dos usuários nas demonstrações contábeis.</p><p><strong>Segunda afirmativa:</strong> verdadeira. Esse objetivo é alcançado pela emissão de uma opinião do auditor sobre se as demonstrações foram elaboradas, em todos os aspectos relevantes, conforme a estrutura de relatório financeiro aplicável.</p><p><strong>Terceira afirmativa:</strong> verdadeira. As demonstrações contábeis são da entidade e são elaboradas pela administração, com supervisão dos responsáveis pela governança. O auditor não prepara as demonstrações; ele as examina.</p><div class="dica">📌 Regra de prova: a responsabilidade pelas demonstrações é da <strong>administração</strong>; a responsabilidade pela opinião é do <strong>auditor</strong>.</div></div></div>
+<div class="questao"><span class="numero">Questão 04</span><p>Ao realizar a auditoria independente de uma sociedade empresária, o auditor verificou que não seria possível a obtenção de evidência apropriada e suficiente de auditoria para fundamentar a sua opinião. No entanto, concluiu que os possíveis efeitos de distorções não detectadas sobre as demonstrações contábeis poderiam ser relevantes, mas não generalizados.</p><p>Nesse caso, o auditor deve expressar uma opinião</p><ul class="alternativas"><li>(A) adversa.</li><li>(B) sem ressalva.</li><li>(C) com ressalva.</li><li>(D) com abstenção.</li></ul><div class="resolucao"><div class="gabarito">✅ Gabarito: C — Opinião com ressalva.</div><p>A questão informa que o auditor <strong>não conseguiu obter evidência apropriada e suficiente</strong>. Isso caracteriza limitação na obtenção de evidência.</p><p>Em seguida, a questão diz que os efeitos poderiam ser <strong>relevantes, mas não generalizados</strong>. Nessa situação, a opinião adequada é <strong>com ressalva</strong>.</p><p>Se a impossibilidade de obter evidência tivesse efeitos relevantes e generalizados, aí seria caso de <strong>abstenção de opinião</strong>.</p><div class="dica">🧠 Macete: não conseguiu evidência + relevante, mas não generalizado = <strong>ressalva</strong>. Não conseguiu evidência + relevante e generalizado = <strong>abstenção</strong>.</div></div></div>
+<footer>Curso de Contabilidade Professor Moreira</footer>
+</section>
+
+<section class="page">
+<header><h1>Auditoria</h1><div class="sub">Parte 2 — Resolução comentada</div></header>
+<div class="questao"><span class="numero">Questão 05</span><p>A Estrutura Conceitual para Trabalhos de Asseguração define os objetivos e elementos essenciais dos serviços de auditoria, destacando a importância de uma abordagem sistemática e disciplinada na emissão de opiniões.</p><p>Os dois tipos de trabalho de asseguração são</p><ul class="alternativas"><li>(A) a Direta e a Indireta.</li><li>(B) a Limitada e a Direta.</li><li>(C) a Razoável e a Indireta.</li><li>(D) a Limitada e Razoável.</li></ul><div class="resolucao"><div class="gabarito">✅ Gabarito: D — Limitada e Razoável.</div><p>Os trabalhos de asseguração são classificados em dois tipos principais:</p><p><strong>Asseguração razoável:</strong> fornece nível elevado de segurança, embora nunca absoluto. A auditoria das demonstrações contábeis é o exemplo clássico.</p><p><strong>Asseguração limitada:</strong> fornece nível menor de segurança. Normalmente, a conclusão é expressa de forma negativa, como: “nada chegou ao nosso conhecimento que nos leve a acreditar...”</p><p>Portanto, os dois tipos são <strong>asseguração limitada</strong> e <strong>asseguração razoável</strong>.</p><div class="dica">📚 Auditoria = asseguração razoável. Revisão = asseguração limitada.</div></div></div>
+<div class="questao"><span class="numero">Questão 06</span><p>O auditor João Batista, ao realizar um trabalho de auditoria para a AXT Ltda., constatou deficiências no controle interno da entidade e, ao aplicar testes, verificou que tais deficiências eram significativas, individualmente ou em conjunto.</p><p>Considerando os postulados da NBC TA 265 – COMUNICAÇÃO DE DEFICIÊNCIAS DE CONTROLE INTERNO, o procedimento adequado a ser seguido por João Batista nessa situação é</p><ul class="alternativas"><li>(A) declarar isenção por se tratar de assuntos internos da entidade.</li><li>(B) confrontar diretamente o Controle Interno.</li><li>(C) reportar por escrito as deficiências encontradas tempestivamente a administração.</li><li>(D) registrar em ata, e divulgar ao término da auditoria.</li></ul><div class="resolucao"><div class="gabarito">✅ Gabarito: C — Reportar por escrito as deficiências encontradas tempestivamente à administração.</div><p>A NBC TA 265 determina que deficiências significativas de controle interno identificadas durante a auditoria devem ser comunicadas tempestivamente e por escrito aos responsáveis pela governança e, quando apropriado, à administração.</p><p>O auditor não deve simplesmente ignorar a deficiência, nem “confrontar” informalmente o controle interno. Também não deve esperar necessariamente o término da auditoria se a deficiência for significativa.</p><p>A comunicação tempestiva permite que a entidade adote providências para corrigir as falhas.</p><div class="dica">🎯 Deficiência significativa de controle interno = comunicação <strong>por escrito</strong> e <strong>tempestiva</strong>.</div></div></div>
+<footer>Curso de Contabilidade Professor Moreira</footer>
+</section>
+
+<section class="page">
+<header><h1>Auditoria</h1><div class="sub">Parte 2 — Resolução comentada</div></header>
+<div class="questao"><span class="numero">Questão 07</span><p>Uma empresa de auditoria independente precisou contratar o trabalho de um especialista na área de Tecnologia da Informação. Após receber as conclusões do especialista, foi constatado que esse trabalho era adequado para fins da auditoria. Com base na NBC TA 620 – UTILIZAÇÃO DO TRABALHO DE ESPECIALISTAS, assinale a afirmativa correta acerca da responsabilidade do auditor ao emitir a sua opinião.</p><ul class="alternativas"><li>(A) O auditor tem sua responsabilidade dividida com o especialista em todo o trabalho.</li><li>(B) O auditor é o único responsável por expressar opinião de auditoria, e essa responsabilidade não é reduzida pelo trabalho de especialista contratado pelo auditor.</li><li>(C) O auditor é responsável pela parte contábil, e o especialista, pelo trabalho que fez.</li><li>(D) O auditor, modificando sua opinião em virtude do trabalho do especialista, não terá nenhuma responsabilidade, sendo a responsabilidade transferida ao especialista.</li></ul><div class="resolucao"><div class="gabarito">✅ Gabarito: B — O auditor continua sendo o único responsável pela opinião.</div><p>O auditor pode utilizar o trabalho de especialista quando precisa de conhecimento técnico em área específica, como tecnologia da informação, engenharia, atuária, avaliação de ativos ou questões ambientais.</p><p>Contudo, mesmo utilizando especialista, a responsabilidade pela opinião de auditoria permanece com o <strong>auditor independente</strong>. O especialista auxilia, mas não substitui o julgamento profissional do auditor.</p><p>Por isso, o uso do trabalho de especialista <strong>não reduz</strong> a responsabilidade do auditor.</p><div class="dica">⚠️ Em auditoria, especialista ajuda; quem assina e responde pela opinião é o auditor.</div></div></div>
+<div class="questao"><span class="numero">Questão 08</span><p>No exercício de 2024, uma sociedade empresária foi incluída em um Plano de Refinanciamento de Impostos. O fato foi apropriadamente divulgado nas demonstrações contábeis. Mesmo sendo divulgado o Plano de Refinanciamento de Impostos, o auditor julgou que o assunto é de importância fundamental para o entendimento pelos usuários das demonstrações contábeis.</p><p>Assim, o auditor independente incluirá, em seu relatório,</p><ul class="alternativas"><li>(A) uma ressalva.</li><li>(B) um fato relevante.</li><li>(C) um parágrafo de ênfase.</li><li>(D) um parágrafo de outros assuntos.</li></ul><div class="resolucao"><div class="gabarito">✅ Gabarito: C — Parágrafo de ênfase.</div><p>O parágrafo de ênfase é usado quando o auditor quer chamar a atenção para assunto apresentado ou divulgado adequadamente nas demonstrações contábeis, mas que é fundamental para o entendimento dos usuários.</p><p>Na questão, o Plano de Refinanciamento de Impostos foi <strong>apropriadamente divulgado</strong>. Logo, não há erro que justifique ressalva. O auditor apenas destaca o assunto por sua relevância.</p><p>Portanto, deve incluir <strong>parágrafo de ênfase</strong>.</p><div class="dica">🌟 Assunto correto e divulgado, mas muito importante = parágrafo de ênfase.</div></div></div>
+<footer>Curso de Contabilidade Professor Moreira</footer>
+</section>
+
+<section class="page">
+<header><h1>Auditoria</h1><div class="sub">Parte 2 — Resolução comentada</div></header>
+<div class="questao"><span class="numero">Questão 09</span><p>Durante a execução dos trabalhos de campo de auditoria das demonstrações financeiras de uma empresa de médio porte, um Auditor, ao revisar os lançamentos contábeis no sistema de gestão, identificou diversas transações de vendas que não tinham respaldo em contratos ou faturas válidas.</p><p>Aplicando os procedimentos previstos na norma de auditoria correspondente, que trata da responsabilidade do auditor em relação à fraude na auditoria de demonstrações contábeis, o Auditor aprofundou a investigação e constatou que um funcionário do setor financeiro havia registrado vendas fictícias para inflar as receitas da empresa, o que caracterizava fraude com a intenção de manipular os resultados financeiros.</p><p>Frente à gravidade da situação, o Auditor deve, imediatamente,</p><ul class="alternativas"><li>(A) procurar a ajuda de especialistas.</li><li>(B) renunciar ao trabalho.</li><li>(C) fazer uma denúncia anônima para a Polícia Federal.</li><li>(D) relatar ao Conselho de Administração.</li></ul><div class="resolucao"><div class="gabarito">✅ Gabarito: D — Relatar ao Conselho de Administração.</div><p>A fraude identificada envolve vendas fictícias para inflar receitas, o que pode distorcer de forma relevante as demonstrações contábeis. Em situações de fraude, o auditor deve comunicar o assunto ao nível apropriado da administração e, quando a situação for relevante, aos responsáveis pela governança.</p><p>O Conselho de Administração é órgão de governança. Por isso, diante da gravidade, a providência adequada é relatar o fato aos responsáveis pela governança.</p><p><strong>Por que as demais estão erradas?</strong></p><p><strong>A)</strong> Especialistas podem ser úteis em algumas situações, mas a primeira providência diante de fraude relevante não é simplesmente buscar especialista.</p><p><strong>B)</strong> Renunciar ao trabalho pode ser cogitado em casos extremos, mas não é automaticamente a medida imediata.</p><p><strong>C)</strong> Denúncia anônima à Polícia Federal não é a providência normal imediata prevista pela norma de auditoria.</p><div class="dica">🚨 Fraude relevante = comunicação ao nível apropriado e aos responsáveis pela governança.</div></div></div>
+<div class="questao"><span class="numero">Questão 10</span><p>Em um treinamento para novos auditores, o instrutor destacou que, mesmo após a execução adequada dos procedimentos, pode haver a emissão de uma opinião inadequada sobre as demonstrações contábeis.</p><p>Esse cenário representa o conceito de risco de auditoria, que pode ser definido como</p><ul class="alternativas"><li>(A) julgamento técnico realizado com base na experiência do auditor, sujeito a diferentes interpretações.</li><li>(B) erro natural ocorrido durante o processo contábil, sem intenção da administração, mas que afeta o resultado final.</li><li>(C) probabilidade de falha nos procedimentos ou controles, levando a conclusões incorretas sobre as demonstrações contábeis.</li><li>(D) possibilidade de o auditor emitir uma opinião inadequada sobre demonstrações contábeis que contenham distorções relevantes não detectadas.</li></ul><div class="resolucao"><div class="gabarito">✅ Gabarito: D — Possibilidade de o auditor emitir opinião inadequada sobre demonstrações com distorções relevantes não detectadas.</div><p>Risco de auditoria é o risco de o auditor expressar uma opinião inadequada quando as demonstrações contábeis contêm distorção relevante.</p><p>Esse risco é composto por:</p><table class="tabela"><tr><th>Componente</th><th>Ideia central</th></tr><tr><td>Risco inerente</td><td>Risco próprio da conta, operação ou atividade antes de considerar controles.</td></tr><tr><td>Risco de controle</td><td>Risco de o controle interno não prevenir, detectar ou corrigir distorção relevante.</td></tr><tr><td>Risco de detecção</td><td>Risco de os procedimentos do auditor não detectarem uma distorção relevante existente.</td></tr></table><p>A alternativa D reproduz o conceito mais adequado de risco de auditoria.</p><div class="dica">🧠 Fórmula mental: risco de auditoria = opinião errada quando há distorção relevante.</div></div></div>
+<footer>Curso de Contabilidade Professor Moreira</footer>
+</section>
+
+<section class="page">
+<header><h1>Resumo Final</h1><div class="sub">Auditoria — Revisão rápida para prova 🚀</div></header>
+<h2>Quadro-resumo dos gabaritos</h2>
+<table class="tabela"><tr><th>Questão</th><th>Gabarito</th><th>Assunto principal</th></tr><tr><td>01</td><td>D</td><td>NBC TA 500 — Confirmação externa</td></tr><tr><td>02</td><td>B</td><td>NBC TA 705 — Opinião adversa</td></tr><tr><td>03</td><td>A</td><td>Objetivo da auditoria</td></tr><tr><td>04</td><td>C</td><td>Limitação de evidência — ressalva</td></tr><tr><td>05</td><td>D</td><td>Asseguração limitada e razoável</td></tr><tr><td>06</td><td>C</td><td>NBC TA 265 — Deficiência de controle interno</td></tr><tr><td>07</td><td>B</td><td>NBC TA 620 — Especialista do auditor</td></tr><tr><td>08</td><td>C</td><td>Parágrafo de ênfase</td></tr><tr><td>09</td><td>D</td><td>Fraude — comunicação à governança</td></tr><tr><td>10</td><td>D</td><td>Risco de auditoria</td></tr></table>
+<h2>Mapa de memorização 🧩</h2>
+<div class="orientacao"><p><strong>Confirmação externa:</strong> evidência obtida diretamente de terceiros.</p><p><strong>Opinião adversa:</strong> distorção relevante e generalizada.</p><p><strong>Abstenção:</strong> impossibilidade de obter evidência com possível efeito relevante e generalizado.</p><p><strong>Ressalva:</strong> problema relevante, mas não generalizado.</p><p><strong>Parágrafo de ênfase:</strong> assunto corretamente divulgado, mas fundamental para entendimento.</p><p><strong>Especialista:</strong> ajuda o auditor, mas não reduz sua responsabilidade.</p><p><strong>Fraude:</strong> comunicar ao nível apropriado e aos responsáveis pela governança.</p><p><strong>Risco de auditoria:</strong> emitir opinião inadequada sobre demonstrações com distorção relevante.</p></div>
+<footer>Curso de Contabilidade Professor Moreira</footer>
+</section>
+</body>
+</html>
